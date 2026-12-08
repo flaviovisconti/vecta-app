@@ -9,7 +9,7 @@
 </p>
 <p align="center"><sub>Analisi video · Live con fotocamera e sensore · Storico (con dati di esempio)</sub></p>
 
-> **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice. Idea, requisiti, scelte tecniche, integrazione con il sensore e test sono stati curati da me.
+> **Come è stato realizzato:** il codice è stato scritto in gran parte da strumenti di AI generativa (Claude), che hanno anche proposto molte delle soluzioni tecniche. Il mio ruolo è stato avere l'idea, decidere le funzionalità, guidare lo sviluppo passo per passo e provare l'app con il sensore. Le mie competenze di programmazione sono ancora di base: sto usando questo progetto anche per studiarle.
 
 ## 🚀 Funzionalità
 
@@ -36,4 +36,4 @@
 4. Apri `http://localhost:3000` in Chrome (necessario per il Bluetooth)
 
 ---
-*Sviluppato da Flavio Visconti.*
+*Progetto di Flavio Visconti, sviluppato con l'AI generativa (Claude).*
