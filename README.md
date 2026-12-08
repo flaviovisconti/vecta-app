@@ -1,29 +1,32 @@
-# 🏋️‍♂️ PowerLift AI - Real-Time Squat Analyzer
+# 🏋️‍♂️ PowerLift AI – Analisi VBT di squat e stacco
 
-**PowerLift AI** è una Web App avanzata che utilizza la Computer Vision per analizzare la biomeccanica dello squat in tempo reale. Progettata specificamente per atleti di Powerlifting, l'app fornisce feedback istantanei sulla validità dell'alzata e sulla velocità di esecuzione.
+**PowerLift AI** è la web app del progetto [**VECTA**](https://github.com/flaviovisconti/vecta). Analizza squat e stacco da video o dalla webcam con un modello di visione artificiale e misura la velocità del bilanciere ripetizione per ripetizione (Velocity Based Training). Può leggere i dati del sensore VECTA via Bluetooth per una misura più precisa.
 
-## 🚀 Funzionalità Principali
+> **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice. Idea, requisiti, scelte tecniche, integrazione con il sensore e test sono stati curati da me.
 
-* **Analisi AI della Profondità:** Calcola l'angolo del ginocchio e verifica la rottura del parallelo (Anca vs Ginocchio) secondo gli standard di gara.
-* **VBT (Velocity Based Training):** Calcolo della velocità media della fase concentrica (m/s) per monitorare l'intensità dell'allenamento.
-* **Bar Path Tracking:** Tracciamento della traiettoria del bilanciere tramite i landmark dei polsi.
-* **Failure Analysis:** Cattura automatica dello screenshot al punto più basso raggiunto (Bottom Position) in caso di ripetizione non valida.
-* **Session Archiving:** Download automatico degli errori con naming dinamico (`Rep X - No Parallel.png`) per l'analisi post-allenamento.
+## 🚀 Funzionalità
 
-## 🛠 Tech Stack
+* **Analisi da video o live:** carica un video dalla galleria oppure usa la webcam, scegliendo tra squat e stacco.
+* **Rilevamento della posa:** MediaPipe Pose individua anca, ginocchio e caviglia e disegna la linea della gamba sul video.
+* **Profondità dello squat:** calcolo dell'angolo del ginocchio per verificare se la ripetizione arriva sotto il parallelo.
+* **Conteggio ripetizioni e velocità:** velocità di picco per ogni ripetizione in m/s, stimata dalla camera.
+* **Fatica:** perdita di velocità di ogni ripetizione rispetto alla migliore della serie.
+* **Sensore Bluetooth:** collegamento via Web Bluetooth al sensore `VBT-Barbell` (VECTA) e calcolo della velocità dai dati dell'accelerometro.
+* **Storico:** sessioni salvate nel browser con ripetizioni e velocità migliore.
 
-* **Framework:** Next.js 15+ (App Router)
-* **AI Engine:** MediaPipe Pose Detection
-* **Frontend:** Tailwind CSS & Lucide Icons
-* **Language:** TypeScript
-* **Version Control:** Git
+## 🛠 Tecnologie
 
-## 📦 Installazione
+* **Framework:** Next.js (App Router), React, TypeScript
+* **Visione artificiale:** MediaPipe Pose
+* **Interfaccia:** Tailwind CSS, installabile come PWA
+* **Hardware:** Web Bluetooth (BLE)
 
-1. Clona la repository: `git clone https://github.com/tuo-username/fitness-ai.git`
+## 📦 Avvio in locale
+
+1. Clona il repository: `git clone https://github.com/flaviovisconti/powerlift-ai.git`
 2. Installa le dipendenze: `npm install`
 3. Avvia lo sviluppo: `npm run dev`
-4. Apri `http://localhost:3000` nel browser.
+4. Apri `http://localhost:3000` in Chrome (necessario per il Bluetooth)
 
 ---
-*Sviluppato da Flavio Visconti come progetto di Biomeccanica e AI.*
+*Sviluppato da Flavio Visconti.*
