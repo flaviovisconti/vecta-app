@@ -1,6 +1,6 @@
-# 🏋️‍♂️ PowerLift AI – Analisi VBT di squat e stacco
+# 🏋️‍♂️ VECTA App – Analisi VBT di squat e stacco
 
-**PowerLift AI** è la web app del progetto [**VECTA**](https://github.com/flaviovisconti/vecta). Analizza squat e stacco da video o dalla webcam con un modello di visione artificiale e misura la velocità del bilanciere ripetizione per ripetizione (Velocity Based Training). Può leggere i dati del sensore VECTA via Bluetooth per una misura più precisa.
+**VECTA App** (nata come *PowerLift AI*) è la web app del progetto [**VECTA**](https://github.com/flaviovisconti/vecta). Analizza squat e stacco da video o dalla webcam con un modello di visione artificiale e misura la velocità del bilanciere ripetizione per ripetizione (Velocity Based Training). Può leggere i dati del sensore VECTA via Bluetooth per una misura più precisa.
 
 > **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice. Idea, requisiti, scelte tecniche, integrazione con il sensore e test sono stati curati da me.
 
@@ -23,7 +23,7 @@
 
 ## 📦 Avvio in locale
 
-1. Clona il repository: `git clone https://github.com/flaviovisconti/powerlift-ai.git`
+1. Clona il repository: `git clone https://github.com/flaviovisconti/vecta-app.git`
 2. Installa le dipendenze: `npm install`
 3. Avvia lo sviluppo: `npm run dev`
 4. Apri `http://localhost:3000` in Chrome (necessario per il Bluetooth)
