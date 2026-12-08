@@ -2,6 +2,13 @@
 
 **VECTA App** (nata come *PowerLift AI*) è la web app del progetto [**VECTA**](https://github.com/flaviovisconti/vecta). Analizza squat e stacco da video o dalla webcam con un modello di visione artificiale e misura la velocità del bilanciere ripetizione per ripetizione (Velocity Based Training). Può leggere i dati del sensore VECTA via Bluetooth per una misura più precisa.
 
+<p align="center">
+  <img src="docs/screenshot_video.png" width="30%" alt="Analisi video: scelta dell'esercizio e caricamento del video">
+  <img src="docs/screenshot_live.png" width="30%" alt="Live tracking con fotocamera e sensore Bluetooth">
+  <img src="docs/screenshot_dati.png" width="30%" alt="Storico delle sessioni">
+</p>
+<p align="center"><sub>Analisi video · Live con fotocamera e sensore · Storico (con dati di esempio)</sub></p>
+
 > **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice. Idea, requisiti, scelte tecniche, integrazione con il sensore e test sono stati curati da me.
 
 ## 🚀 Funzionalità
